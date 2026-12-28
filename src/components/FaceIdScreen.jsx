@@ -46,7 +46,7 @@ export default function FaceIdScreen({ onComplete }) {
 
     // 4. Timeline for biometric verification progression
     const timer1 = setTimeout(() => {
-      setStatusText('Memverifikasi Identitas: Desy Eirlea Driselle...');
+      setStatusText('Memverifikasi Identitas: Jenita Aulia (16 Tahun)...');
     }, 1200);
 
     const timer2 = setTimeout(() => {
@@ -218,8 +218,8 @@ export default function FaceIdScreen({ onComplete }) {
           }}
         >
           <img
-            src="/luc 1.jpeg"
-            alt="Desy Eirlea Driselle Face ID"
+            src="/jenita7.jpeg"
+            alt="Jenita Aulia Face ID"
             style={{
               width: '100%',
               height: '100%',
@@ -314,7 +314,7 @@ export default function FaceIdScreen({ onComplete }) {
           }}
         >
           {scanState === 'verified'
-            ? 'Akses Diberikan untuk Desy Eirlea Driselle 🤍'
+            ? 'Akses Diberikan untuk Jenita Aulia (16 Tahun) 🤍'
             : 'Posisikan wajah di dalam bingkai'}
         </p>
       </div>

@@ -118,7 +118,7 @@ export default function PasscodeScreen({ onUnlock }) {
         }
       });
     } else {
-      setErrorMsg('Kode sandi belum tepat, coba lagi ya sayang 🤍');
+      setErrorMsg('Kode sandi belum tepat, coba lagi ya Jenita 🤍');
       
       gsap.to(dotsRef.current, {
         x: [-12, 12, -8, 8, -4, 4, 0],
@@ -269,7 +269,7 @@ export default function PasscodeScreen({ onUnlock }) {
               letterSpacing: '0.3px',
             }}
           >
-            For You, Desy 🤍
+            For You, Jenita 🤍
           </h2>
           <p
             style={{

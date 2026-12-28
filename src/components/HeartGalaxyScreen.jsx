@@ -245,7 +245,7 @@ export default function HeartGalaxyScreen({ onContinue, onPlayMusic }) {
             lineHeight: '1.2',
           }}
         >
-          Untuk DESY EIRLEA DRISELLE
+          Untuk JENITA AULIA
         </h2>
 
         <p
@@ -257,7 +257,7 @@ export default function HeartGalaxyScreen({ onContinue, onPlayMusic }) {
             textShadow: '0 0 10px rgba(255, 133, 162, 0.6)',
           }}
         >
-          Spesial Untukmu Sayang 🤍
+          16 Tahun · Kenangan MTs 🤍
         </p>
       </div>
 
@@ -568,7 +568,7 @@ export default function HeartGalaxyScreen({ onContinue, onPlayMusic }) {
                 gap: '8px',
               }}
             >
-              <span>ketukk dulu ya sayang</span>
+              <span>ketuk dulu ya Jenita</span>
               <span style={{ fontSize: '1.2rem' }}>✨</span>
             </p>
           </div>

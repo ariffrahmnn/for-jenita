@@ -56,82 +56,72 @@ const rawLetterSections = [
   {
     id: 'intro',
     type: 'p',
-    text: "Kalau kamu sudah sampai di halaman ini, berarti kamu sudah melihat sedikit demi sedikit kenangan yang kita punya. Mungkin semuanya terlihat sederhana. Hanya beberapa foto, beberapa halaman, dan lagu yang menemani. Tapi di balik semuanya, ada banyak waktu, pikiran, dan perasaan yang ingin aku sampaikan.",
+    text: "Kalau lu sudah sampai di halaman ini, berarti lu sudah lihat sedikit demi sedikit kenangan yang kita punya selama di MTs. Memang sederhana, cuma beberapa foto, cerita receh, dan lagu yang menemani. Tapi di balik semuanya, ada banyak momen yang sayang banget kalau sampai lupa.",
   },
   {
     id: 'h1',
     type: 'accent_h',
-    text: "Aku ingin mengucapkan terima kasih.",
+    text: "Terima kasih sudah jadi bagian dari cerita MTs.",
   },
   {
     id: 'p1',
     type: 'p',
-    text: "Terima kasih karena sudah hadir dalam hidupku. Terima kasih karena sudah menjadi tempatku bercerita, tertawa, mengeluh, bahkan diam tanpa harus menjelaskan apa pun. Kehadiranmu membuat hari-hariku terasa berbeda. Banyak hal yang dulunya terasa biasa saja, sekarang menjadi sesuatu yang selalu ingin kuingat karena ada kamu di dalamnya.",
+    text: "Kita kenal semenjak masuk MTs. Walaupun beda kelas dan di sekolah juga jarang main bareng, ternyata karena rumah nggak terlalu jauh, ujung-ujungnya malah sering main bareng juga. Mulai dari raun-raun nggak jelas di jalan, cerita panjang lebar, sampai ketawa gara-gara hal receh.",
   },
   {
     id: 'p2',
     type: 'p',
-    text: "Aku sering memperhatikan hal-hal kecil tentangmu. Cara kamu tersenyum ketika sedang benar-benar bahagia. Pose andalanmu ketika berfoto. Tatapanmu yang mungkin terlihat jutek bagi orang lain, tapi justru selalu terlihat menggemaskan di mataku. Cara kamu memakai kebaya yang membuatku selalu terpana. Semua itu mungkin terlihat sederhana, tapi entah kenapa selalu berhasil membuatku semakin menyayangimu.",
+    text: "Sekarang kita memang masih barengan dan masih sering main bareng. Tapi nggak kerasa, bentar lagi kita bakal tamat sekolah MTs dan masing-masing bakal lanjut ke jalan dan sekolah yang berbeda.",
   },
   {
     id: 'h2',
     type: 'accent_h',
-    text: "Aku juga ingin meminta maaf.",
+    text: "Selamat ulang tahun ke-16, Jenita Aulia.",
   },
   {
     id: 'p3',
     type: 'p',
-    text: "Mungkin ada waktu ketika aku mengecewakanmu. Ada kata-kata yang kurang baik, sikap yang kurang peka, atau keputusan yang membuatmu sedih. Aku tidak bisa mengubah apa yang sudah terjadi, tetapi aku ingin terus belajar supaya bisa menjadi seseorang yang lebih baik untukmu. Bukan karena aku harus sempurna, tetapi karena kamu pantas mendapatkan seseorang yang selalu berusaha.",
+    text: "Di umur lu yang ke-16 tahun ini, semoga lu selalu sehat, makin dewasa, dan semua impian serta cita-cita lu setelah lulus MTs nanti bisa tercapai. Jangan pernah berubah jadi orang yang asing ya kalau nanti kita udah jarang ketemu.",
   },
   {
     id: 'p4',
     type: 'p',
-    text: "Aku tidak tahu bagaimana masa depan akan berjalan. Akan ada hari-hari yang mudah, dan mungkin ada juga hari-hari yang sulit. Tapi satu hal yang ingin selalu kuusahakan adalah tetap memilihmu, setiap hari, dalam keadaan apa pun.",
-  },
-  {
-    id: 'p5',
-    type: 'p',
-    text: "Hadiah kecil ini mungkin tidak sempurna. Tampilannya mungkin belum seindah yang kamu bayangkan saat pertama kali melihatnya. Tapi sama seperti hubungan kita, semuanya dibuat sedikit demi sedikit, diperbaiki pelan-pelan, dan dijaga dengan sepenuh hati.",
-  },
-  {
-    id: 'p6',
-    type: 'p',
-    text: "Semoga setiap foto di sini bisa mengingatkanmu bahwa ada seseorang yang selalu mengagumimu, bahkan di saat kamu merasa biasa-biasa saja.",
+    text: "Nanti kalau suatu hari kita udah sibuk sama dunia masing-masing, semoga scrapbook kecil ini bisa ngingetin lu kalau kita pernah seseru itu waktu masih barengan sebelum lulus MTs.",
   },
   {
     id: 'b1',
     type: 'bullet',
-    text: "✦ Terima kasih sudah menjadi dirimu sendiri.",
+    text: "✦ Terima kasih sudah jadi temen raun-raun yang paling asik.",
   },
   {
     id: 'b2',
     type: 'bullet',
-    text: "✦ Terima kasih sudah bertahan sejauh ini bersamaku.",
+    text: "✦ Terima kasih sudah selalu ada buat dengerin curhat dan ketawa bareng.",
   },
   {
     id: 'b3',
     type: 'bullet',
-    text: "✦ Dan terima kasih karena masih memberiku kesempatan untuk terus berjalan di sampingmu.",
+    text: "✦ Semoga setelah tamat MTs nanti, kita tetap saling ingat dan tetap akrab.",
   },
   {
     id: 's_love',
     type: 'signoff_love',
-    text: "Aku sayang kamu.",
+    text: "Sukses terus di usia 16 tahun, Jenita.",
   },
   {
     id: 's_today',
     type: 'signoff_sub',
-    text: "Hari ini.",
+    text: "Hari ini masih barengan.",
   },
   {
     id: 's_tomorrow',
     type: 'signoff_sub',
-    text: "Besok.",
+    text: "Bentar lagi pisah sekolah.",
   },
   {
     id: 's_forever',
     type: 'signoff_sub',
-    text: "Dan selamanya.",
+    text: "Tapi kenangannya selamanya.",
   },
   {
     id: 's_heart',
@@ -209,56 +199,51 @@ export default function ScrapbookBook({
   const desyPhotos = [
     {
       id: 1,
-      image: '/luc 1.jpeg',
-      tabLabel: '1. Senja',
+      image: '/jenita1.jpeg',
       title: 'Pesona Pertama',
-      caption: 'Kamu selalu cantik dalam keadaan apa pun, tapi entah kenapa, di foto ini aku benar-benar terpukau',
-      date: 'Senja di Tepi Pantai',
-      stamp: 'TERPUKAU 🌸',
+      caption: 'lu selalu cantik dalam keadaan apa pun, tapi jangan GR, dikit aja',
+      date: 'Kenangan MTs',
+      stamp: 'CANTIK 🌸',
       pinColor: '#ff758f',
       accentColor: '#ffe4ea',
     },
     {
       id: 2,
-      image: '/luc 2.jpeg',
-      tabLabel: '2. Pose Andalan',
-      title: 'Pose Andalan',
-      caption: 'Pose andalan kamu... dan entah kenapa, aku nggak pernah bosan melihatnya.',
-      date: 'Suasana Hangat Kafe',
-      stamp: 'FAVORITE ♡',
+      image: '/jenita2.jpeg',
+      title: 'Masih Barengan',
+      caption: 'Masih barengan, masih sering main bareng, tapi bentar lagi kita bakal pisah karena mau tamat MTs.',
+      date: 'Raun-Raun Bareng',
+      stamp: 'MAIN BARENG ♡',
       pinColor: '#ffd700',
       accentColor: '#fef3c7',
     },
     {
       id: 3,
-      image: '/luc 3.jpeg',
-      tabLabel: '3. Menggemaskan',
-      title: 'Hangat & Menggemaskan',
-      caption: 'Mungkin bagi orang lain kamu terlihat sedikit judes. Tapi yang aku lihat justru seseorang yang sangat menggemaskan. Tatapanmu mungkin terlihat tenang, tapi bagiku selalu terasa hangat',
-      date: 'Hammock di Bawah Teduh',
-      stamp: 'SO SWEET ✨',
+      image: '/jenita3.jpeg',
+      title: 'Temen Deket',
+      caption: 'Beda kelas di MTs bukan halangan buat deket. Rumah deket, ujung-ujungnya tetep jadi temen curhat dan ketawa hal receh.',
+      date: 'Cerita Kita',
+      stamp: 'SERU TERUS ✨',
       pinColor: '#10b981',
       accentColor: '#dcfce7',
     },
     {
       id: 4,
-      image: '/luc 4.jpeg',
-      tabLabel: '4. Idulfitri',
-      title: 'Hari Kemenangan',
-      caption: 'Hari itu adalah Idulfitri, tapi yang paling aku ingat justru kamu. Tetap dengan pose andalanmu, tetap berhasil membuatku tersenyum setiap kali melihatnya',
-      date: 'Momen Idulfitri',
-      stamp: 'IDULFITRI 🤍',
+      image: '/jenita4.jpeg',
+      title: 'Menuju Tamat MTs',
+      caption: 'Sebentar lagi masa MTs ini selesai, tapi semua cerita jalan-jalan nggak jelas bareng lu nggak bakal dilupain.',
+      date: 'Menuju Lulus MTs',
+      stamp: 'OTW LULUS 🤍',
       pinColor: '#0ea5e9',
       accentColor: '#e0f2fe',
     },
     {
       id: 5,
-      image: '/luc 5.jpeg',
-      tabLabel: '5. Gaun Anggun',
-      title: 'Bidadari yang Bersinar',
-      caption: 'Melihatmu mengenakan gaun ini benar-benar membuatku terpana. Bukan hanya karena penampilannya, tetapi karena setiap senyummu selalu berhasil membuat semuanya terasa lebih indah',
-      date: 'Malam Istimewa',
-      stamp: 'ANGGUN 👑',
+      image: '/jenita5.jpeg',
+      title: 'Jangan Lupa Ya',
+      caption: 'Nanti kalau udah tamat MTs dan pisah sekolah, jangan lupa kita pernah seseru ini barengan ya, Jenita.',
+      date: 'Sahabat MTs · 16 Thn',
+      stamp: 'KENANGAN 👑',
       pinColor: '#f59e0b',
       accentColor: '#fef3c7',
     },
@@ -847,7 +832,7 @@ export default function ScrapbookBook({
                     marginBottom: '6px',
                   }}
                 >
-                  Desy's Memory Book
+                  Jenita's Memory Book
                 </h1>
 
                 <div
@@ -868,7 +853,7 @@ export default function ScrapbookBook({
                     marginBottom: '4px',
                   }}
                 >
-                  Untuk Desy Eirlea Driselle 🤍
+                  Untuk Jenita Aulia (16 Tahun) 🤍
                 </p>
 
                 <p
@@ -879,7 +864,7 @@ export default function ScrapbookBook({
                     fontStyle: 'italic',
                   }}
                 >
-                  Dibuat dengan seluruh ketulusan & cinta 🤍
+                  Masih barengan sebelum tamat sekolah MTs 🤍
                 </p>
               </div>
 
@@ -931,10 +916,10 @@ export default function ScrapbookBook({
                   PAMERAN 01
                 </p>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.12rem', color: '#2e1c24', margin: '0 0 2px 0', lineHeight: 1.25 }}>
-                  Awalan baru buat aku yaitu kenal kamu lebih dalam
+                  Kenalan sejak masuk MTs
                 </h3>
                 <p style={{ fontSize: '0.68rem', color: '#8c6571', margin: 0, fontStyle: 'italic' }}>
-                  Kenangan Manis Bersamamu 🤍
+                  Kenangan Manis Sebelum Tamat MTs 🤍
                 </p>
               </div>
 
@@ -968,8 +953,8 @@ export default function ScrapbookBook({
 
                 <div style={{ position: 'relative' }}>
                   <img
-                    src="/luc 1.jpeg"
-                    alt="Desy 1"
+                    src="/jenita1.jpeg"
+                    alt="Jenita 1"
                     style={{ width: '100%', height: '175px', objectFit: 'cover', borderRadius: '4px' }}
                   />
                   <div
@@ -1001,7 +986,7 @@ export default function ScrapbookBook({
                     lineHeight: '1.3',
                   }}
                 >
-                  "Kamu selalu cantik dalam keadaan apa pun, tapi entah kenapa, di foto ini aku benar-benar terpukau" 🌸
+                  "lu selalu cantik dalam keadaan apa pun, tapi jangan GR, dikit aja" 🌸
                 </p>
               </div>
 
@@ -1040,7 +1025,7 @@ export default function ScrapbookBook({
                     margin: 0,
                   }}
                 >
-                  "Dari awal kita saling sapa, ada ketenangan yang gak pernah aku rasakan sebelumnya. Setiap cerita kecil bersamamu adalah lembaran baru yang ingin terus kubaca selamanya."
+                  "Masih barengan, masih sering main bareng, tapi bentar lagi kita bakal pisah karena mau tamat sekolah MTs. Semua momen kecil bareng lu bakal selalu jadi cerita yang paling seru."
                 </p>
               </div>
 
@@ -1132,7 +1117,7 @@ export default function ScrapbookBook({
                     paddingTop: '2px',
                   }}
                 >
-                  Banyak hal yang dulunya terasa biasa saja, sekarang menjadi sesuatu yang selalu ingin kuingat karena ada kamu di dalamnya. Cara kamu tersenyum ketika sedang benar-benar bahagia selalu berhasil menghangatkan hariku 🤍
+                  kita kenal semenjak masuk MTs, ya walaupun beda kelas, di sekolah juga jarang main bareng, harusnya sih nggak sedeket ini. tapi karena rumah kita nggak terlalu jauh, ujung-ujungnya sering main bareng juga. dari raun raun gajelas di jlan, curhat, sampe ketawa gara-gara hal receh.
                 </p>
               </div>
 
@@ -1149,8 +1134,8 @@ export default function ScrapbookBook({
               >
                 <div style={{ position: 'relative' }}>
                   <img
-                    src="/luc 2.jpeg"
-                    alt="Desy 2"
+                    src="/jenita2.jpeg"
+                    alt="Jenita 2"
                     style={{ width: '100%', height: '165px', objectFit: 'cover', borderRadius: '4px' }}
                   />
                   <div
@@ -1182,7 +1167,7 @@ export default function ScrapbookBook({
                     lineHeight: '1.3',
                   }}
                 >
-                  "Pose andalan kamu... dan entah kenapa, aku nggak pernah bosan melihatnya." ♡
+                  "Masih barengan, masih main bareng, sebelum nanti sibuk di sekolah masing-masing." ♡
                 </p>
               </div>
 
@@ -1232,37 +1217,38 @@ export default function ScrapbookBook({
                   PAMERAN 03
                 </p>
                 <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.12rem', color: '#2e1c24', margin: '0 0 2px 0' }}>
-                  5 Potret Kenangan Desy Eirlea Driselle
+                  5 Potret Kenangan Jenita Aulia
                 </h3>
                 <p style={{ fontSize: '0.68rem', color: '#8c6571', margin: 0, fontStyle: 'italic' }}>
                   Ketuk foto untuk memperbesar (zoom) 🔍
                 </p>
               </div>
 
-              {/* 5 Tabs / Pills Selector Row with Horizontal Scroll & Quick Arrows */}
+              {/* Swipe Row with Pink Accent Chevrons Left & Right */}
               <div
                 style={{
                   width: '100%',
-                  maxWidth: '300px',
+                  maxWidth: '290px',
                   display: 'flex',
                   alignItems: 'center',
-                  gap: '3px',
-                  marginBottom: '4px',
+                  justifyContent: 'space-between',
+                  gap: '8px',
+                  marginBottom: '6px',
+                  padding: '4px 8px',
+                  background: '#fff0f5',
+                  border: '1px solid #ffd1dc',
+                  borderRadius: '16px',
                 }}
               >
-                {/* Scroll Left Arrow */}
+                {/* Swipe Left Arrow */}
                 <button
-                  onClick={() => {
-                    if (tabContainerRef.current) {
-                      tabContainerRef.current.scrollBy({ left: -80, behavior: 'smooth' });
-                    }
-                  }}
+                  onClick={() => handleSelectPhoto(activePhotoIdx > 0 ? activePhotoIdx - 1 : desyPhotos.length - 1)}
                   style={{
-                    background: 'rgba(255, 255, 255, 0.92)',
-                    border: '1px solid #ffd1dc',
+                    background: 'rgba(255, 255, 255, 0.95)',
+                    border: '1.5px solid #ff85a2',
                     borderRadius: '50%',
-                    width: '22px',
-                    height: '22px',
+                    width: '26px',
+                    height: '26px',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1270,64 +1256,33 @@ export default function ScrapbookBook({
                     color: '#ff4d6d',
                     padding: 0,
                     flexShrink: 0,
-                    boxShadow: '0 1px 4px rgba(255, 77, 109, 0.15)',
+                    boxShadow: '0 2px 6px rgba(255, 77, 109, 0.2)',
                   }}
-                  title="Geser Tab ke Kiri"
+                  title="Foto Sebelumnya"
                 >
-                  <ChevronLeft size={13} />
+                  <ChevronLeft size={15} />
                 </button>
 
-                {/* Horizontally Scrollable / Swipeable Tabs Container */}
-                <div
-                  ref={tabContainerRef}
+                <span
                   style={{
-                    display: 'flex',
-                    gap: '5px',
-                    overflowX: 'auto',
-                    scrollbarWidth: 'none',
-                    WebkitOverflowScrolling: 'touch',
-                    scrollBehavior: 'smooth',
-                    padding: '2px 2px',
-                    flex: 1,
+                    fontSize: '0.72rem',
+                    fontWeight: '700',
+                    color: '#c9184a',
+                    letterSpacing: '0.4px',
                   }}
                 >
-                  {desyPhotos.map((p, idx) => (
-                    <button
-                      key={p.id}
-                      onClick={() => handleSelectPhoto(idx)}
-                      style={{
-                        padding: '4px 9px',
-                        borderRadius: '13px',
-                        border: activePhotoIdx === idx ? '1.5px solid #ff4d6d' : '1px solid #ffd1dc',
-                        background: activePhotoIdx === idx ? '#ff4d6d' : '#ffffff',
-                        color: activePhotoIdx === idx ? '#ffffff' : '#704250',
-                        fontSize: '0.68rem',
-                        fontWeight: activePhotoIdx === idx ? '700' : '500',
-                        cursor: 'pointer',
-                        whiteSpace: 'nowrap',
-                        transition: 'all 0.2s ease',
-                        boxShadow: activePhotoIdx === idx ? '0 2px 6px rgba(255, 77, 109, 0.3)' : 'none',
-                        flexShrink: 0,
-                      }}
-                    >
-                      {p.tabLabel}
-                    </button>
-                  ))}
-                </div>
+                  Potret {activePhotoIdx + 1} / {desyPhotos.length} · Geser ↔
+                </span>
 
-                {/* Scroll Right Arrow */}
+                {/* Swipe Right Arrow */}
                 <button
-                  onClick={() => {
-                    if (tabContainerRef.current) {
-                      tabContainerRef.current.scrollBy({ left: 80, behavior: 'smooth' });
-                    }
-                  }}
+                  onClick={() => handleSelectPhoto((activePhotoIdx + 1) % desyPhotos.length)}
                   style={{
-                    background: 'rgba(255, 255, 255, 0.92)',
-                    border: '1px solid #ffd1dc',
+                    background: 'rgba(255, 255, 255, 0.95)',
+                    border: '1.5px solid #ff85a2',
                     borderRadius: '50%',
-                    width: '22px',
-                    height: '22px',
+                    width: '26px',
+                    height: '26px',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -1335,11 +1290,11 @@ export default function ScrapbookBook({
                     color: '#ff4d6d',
                     padding: 0,
                     flexShrink: 0,
-                    boxShadow: '0 1px 4px rgba(255, 77, 109, 0.15)',
+                    boxShadow: '0 2px 6px rgba(255, 77, 109, 0.2)',
                   }}
-                  title="Geser Tab ke Kanan"
+                  title="Foto Selanjutnya"
                 >
-                  <ChevronRight size={13} />
+                  <ChevronRight size={15} />
                 </button>
               </div>
 
@@ -1679,7 +1634,7 @@ export default function ScrapbookBook({
                     margin: 0,
                   }}
                 >
-                  Kamu juga sepertinya sudah tahu, kalau lagu ini selalu bisa membuatku teringat kamu, karena aku benar-benar menaruh kamu di lagu ini 🎵
+                  Lagu ini bakal selalu ngingetin sama momen-momen kita waktu masih barengan di MTs, sebelum nanti kita lulus dan pisah sekolah 🎵
                 </p>
               </div>
 
@@ -1749,7 +1704,7 @@ export default function ScrapbookBook({
                       Lagu Spesial Untukmu 🎵
                     </p>
                     <p style={{ fontSize: '0.68rem', color: 'rgba(255,255,255,0.7)', margin: '0 0 4px 0' }}>
-                      Our Favorite Song · Special for Desy 🤍
+                      Our Favorite Song · Special for Jenita 🤍
                     </p>
 
                     <div style={{ display: 'flex', alignItems: 'flex-end', gap: '2px', height: '12px' }}>
@@ -1993,7 +1948,12 @@ export default function ScrapbookBook({
                       <div
                         key="letter-polaroid-foto-5"
                         className="polaroid-card"
-                        onClick={() => handleOpenZoom(desyPhotos[4])}
+                        onClick={() => handleOpenZoom({
+                          image: '/jenita6.jpeg',
+                          title: 'Kenangan MTs',
+                          caption: 'Masih barengan dan main bareng sebelum lulus MTs',
+                          date: 'Jenita Aulia · 16 Tahun',
+                        })}
                         style={{
                           width: '145px',
                           padding: '7px 7px 10px',
@@ -2019,12 +1979,12 @@ export default function ScrapbookBook({
                           }}
                         />
                         <img
-                          src="/luc 5.jpeg"
-                          alt="Desy Gaun Anggun"
+                          src="/jenita6.jpeg"
+                          alt="Jenita Aulia"
                           style={{ width: '100%', height: '145px', objectFit: 'cover', borderRadius: '4px', display: 'block' }}
                         />
                         <p style={{ fontFamily: 'var(--font-handwriting)', fontSize: '0.8rem', color: '#704250', textAlign: 'center', margin: '4px 0 0 0', lineHeight: 1.2 }}>
-                          anggunmu bidadari ♡ (zoom 🔍)
+                          kenangan MTs bareng lu ♡ (zoom 🔍)
                         </p>
                       </div>
                     </div>
@@ -2033,7 +1993,7 @@ export default function ScrapbookBook({
                     <div style={{ textAlign: 'left', marginBottom: '8px' }}>
                       <span style={{ fontSize: '1.1rem' }}>💌</span>
                       <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.2rem', color: '#c9184a', margin: '2px 0 0 0', fontWeight: '700' }}>
-                        Hai, sayang.
+                        Hai, Jenita.
                       </h4>
                     </div>
 
@@ -2233,10 +2193,10 @@ export default function ScrapbookBook({
                   APRESIASI
                 </p>
                 <h4 style={{ fontFamily: 'var(--font-display)', fontSize: '1.05rem', color: '#2e1c24', margin: '0 0 4px 0', fontStyle: 'italic' }}>
-                  Thank You for Staying untuk Desy...
+                  Thank You for Staying, Jenita...
                 </h4>
                 <p style={{ fontSize: '0.78rem', color: '#8c6571', margin: '0 0 8px 0' }}>
-                  Terima kasih karena tetap ada dan menemani perjalananku.
+                  Terima kasih sudah jadi temen main bareng & curhat selama di MTs (16 Tahun).
                 </p>
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', justifyContent: 'center' }}>
@@ -2579,7 +2539,7 @@ export default function ScrapbookBook({
               MAKE A WISH
             </span>
             <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.35rem', color: '#2e1c24', margin: '4px 0 12px 0' }}>
-              Harapan Untuk Desy ✨
+              Harapan Untuk Jenita (16 Tahun) ✨
             </h3>
 
             {/* Cake Graphic */}
@@ -2652,7 +2612,7 @@ export default function ScrapbookBook({
             {!candleBlown ? (
               <>
                 <p style={{ fontFamily: 'var(--font-handwriting)', fontSize: '1.2rem', color: '#4a2c38', marginBottom: '14px' }}>
-                  Pikirkan satu harapan terindahmu sebelum meniup lilinnya ya sayang... 🤍
+                  Pikirkan satu harapan terindahmu di usia 16 tahun sebelum meniup lilinnya ya Jenita... 🤍
                 </p>
                 <button
                   onClick={handleBlowCandle}
