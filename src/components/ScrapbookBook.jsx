@@ -56,22 +56,22 @@ const rawLetterSections = [
   {
     id: 'intro',
     type: 'p',
-    text: "Kalau lu sudah sampai di halaman ini, berarti lu sudah lihat sedikit demi sedikit kenangan yang kita punya selama di MTs. Memang sederhana, cuma beberapa foto, cerita receh, dan lagu yang menemani. Tapi di balik semuanya, ada banyak momen yang sayang banget kalau sampai lupa.",
+    text: "Kalau lu sudah sampai di halaman ini, berarti lu sudah lihat sedikit demi sedikit kenangan yang kita punya. Memang sederhana, cuma beberapa foto, cerita receh, dan lagu yang menemani. Tapi di balik semuanya, ada banyak momen main bareng yang sayang banget kalau sampai lupa.",
   },
   {
     id: 'h1',
     type: 'accent_h',
-    text: "Terima kasih sudah jadi bagian dari cerita MTs.",
+    text: "Terima kasih sudah jadi temen main yang paling seru.",
   },
   {
     id: 'p1',
     type: 'p',
-    text: "Kita kenal semenjak masuk MTs. Walaupun beda kelas dan di sekolah juga jarang main bareng, ternyata karena rumah nggak terlalu jauh, ujung-ujungnya malah sering main bareng juga. Mulai dari raun-raun nggak jelas di jalan, cerita panjang lebar, sampai ketawa gara-gara hal receh.",
+    text: "Kita memang kenal semenjak masuk MTs. Walaupun beda kelas dan di sekolah juga jarang main bareng, ternyata karena rumah nggak terlalu jauh, ujung-ujungnya malah sering main bareng di luar sekolah. Mulai dari raun-raun nggak jelas di jalan, cerita panjang lebar, sampai ketawa gara-gara hal receh.",
   },
   {
     id: 'p2',
     type: 'p',
-    text: "Sekarang kita memang masih barengan dan masih sering main bareng. Tapi nggak kerasa, bentar lagi kita bakal tamat sekolah MTs dan masing-masing bakal lanjut ke jalan dan sekolah yang berbeda.",
+    text: "Sekarang kita masih barengan dan masih sering main bareng. Tapi nggak kerasa, bentar lagi kita bakal tamat sekolah MTs dan masing-masing bakal lanjut ke jalan dan sekolah yang berbeda.",
   },
   {
     id: 'h2',
@@ -86,7 +86,7 @@ const rawLetterSections = [
   {
     id: 'p4',
     type: 'p',
-    text: "Nanti kalau suatu hari kita udah sibuk sama dunia masing-masing, semoga scrapbook kecil ini bisa ngingetin lu kalau kita pernah seseru itu waktu masih barengan sebelum lulus MTs.",
+    text: "Nanti kalau suatu hari kita udah sibuk sama dunia masing-masing, semoga scrapbook kecil ini bisa ngingetin lu kalau kita pernah seseru itu waktu masih sering main bareng sebelum lulus.",
   },
   {
     id: 'b1',
@@ -101,7 +101,7 @@ const rawLetterSections = [
   {
     id: 'b3',
     type: 'bullet',
-    text: "✦ Semoga setelah tamat MTs nanti, kita tetap saling ingat dan tetap akrab.",
+    text: "✦ Semoga setelah lulus nanti, kita tetap saling ingat dan tetap main bareng kalau ada waktu.",
   },
   {
     id: 's_love',
@@ -202,7 +202,7 @@ export default function ScrapbookBook({
       image: '/jenita1.jpeg',
       title: 'Pesona Pertama',
       caption: 'lu selalu cantik dalam keadaan apa pun, tapi jangan GR, dikit aja',
-      date: 'Kenangan MTs',
+      date: 'Kenangan Kita',
       stamp: 'CANTIK 🌸',
       pinColor: '#ff758f',
       accentColor: '#ffe4ea',
@@ -221,7 +221,7 @@ export default function ScrapbookBook({
       id: 3,
       image: '/jenita3.jpeg',
       title: 'Temen Deket',
-      caption: 'Beda kelas di MTs bukan halangan buat deket. Rumah deket, ujung-ujungnya tetep jadi temen curhat dan ketawa hal receh.',
+      caption: 'Walaupun beda kelas dan di sekolah jarang bareng, karena rumah deket ujung-ujungnya tetep jadi temen curhat dan ketawa hal receh.',
       date: 'Cerita Kita',
       stamp: 'SERU TERUS ✨',
       pinColor: '#10b981',
@@ -230,9 +230,9 @@ export default function ScrapbookBook({
     {
       id: 4,
       image: '/jenita4.jpeg',
-      title: 'Menuju Tamat MTs',
-      caption: 'Sebentar lagi masa MTs ini selesai, tapi semua cerita jalan-jalan nggak jelas bareng lu nggak bakal dilupain.',
-      date: 'Menuju Lulus MTs',
+      title: 'Menuju Lulus',
+      caption: 'Sebentar lagi mau lulus dan bakal jarang ketemu, tapi semua cerita jalan-jalan nggak jelas bareng lu nggak bakal dilupain.',
+      date: 'Menuju Lulus',
       stamp: 'OTW LULUS 🤍',
       pinColor: '#0ea5e9',
       accentColor: '#e0f2fe',
@@ -241,8 +241,8 @@ export default function ScrapbookBook({
       id: 5,
       image: '/jenita5.jpeg',
       title: 'Jangan Lupa Ya',
-      caption: 'Nanti kalau udah tamat MTs dan pisah sekolah, jangan lupa kita pernah seseru ini barengan ya, Jenita.',
-      date: 'Sahabat MTs · 16 Thn',
+      caption: 'Nanti kalau udah lulus dan sibuk masing-masing, jangan lupa kita pernah seseru ini main bareng ya, Jenita.',
+      date: 'Main Bareng · 16 Thn',
       stamp: 'KENANGAN 👑',
       pinColor: '#f59e0b',
       accentColor: '#fef3c7',
@@ -864,7 +864,7 @@ export default function ScrapbookBook({
                     fontStyle: 'italic',
                   }}
                 >
-                  From Cacaa · Masih barengan sebelum tamat sekolah MTs 🤍
+                  From Cacaa · Masih barengan & sering main bareng 🤍
                 </p>
               </div>
 
@@ -919,7 +919,7 @@ export default function ScrapbookBook({
                   Kenalan sejak masuk MTs
                 </h3>
                 <p style={{ fontSize: '0.68rem', color: '#8c6571', margin: 0, fontStyle: 'italic' }}>
-                  Kenangan Manis Sebelum Tamat MTs 🤍
+                  Kenangan Manis Main Bareng 🤍
                 </p>
               </div>
 
@@ -1634,7 +1634,7 @@ export default function ScrapbookBook({
                     margin: 0,
                   }}
                 >
-                  Lagu ini bakal selalu ngingetin sama momen-momen kita waktu masih barengan di MTs, sebelum nanti kita lulus dan pisah sekolah 🎵
+                  Lagu ini bakal selalu ngingetin sama momen-momen kita waktu masih sering main bareng dan raun-raun, sebelum nanti kita lulus dan pisah sekolah 🎵
                 </p>
               </div>
 
@@ -1950,8 +1950,8 @@ export default function ScrapbookBook({
                         className="polaroid-card"
                         onClick={() => handleOpenZoom({
                           image: '/jenita6.jpeg',
-                          title: 'Kenangan MTs',
-                          caption: 'Masih barengan dan main bareng sebelum lulus MTs',
+                          title: 'Kenangan Kita',
+                          caption: 'Masih barengan dan main bareng sebelum lulus',
                           date: 'Jenita Aulia · 16 Tahun',
                         })}
                         style={{
@@ -1984,7 +1984,7 @@ export default function ScrapbookBook({
                           style={{ width: '100%', height: '145px', objectFit: 'cover', borderRadius: '4px', display: 'block' }}
                         />
                         <p style={{ fontFamily: 'var(--font-handwriting)', fontSize: '0.8rem', color: '#704250', textAlign: 'center', margin: '4px 0 0 0', lineHeight: 1.2 }}>
-                          kenangan MTs bareng lu ♡ (zoom 🔍)
+                          temen main bareng & raun-raun ♡ (zoom 🔍)
                         </p>
                       </div>
                     </div>
@@ -2196,7 +2196,7 @@ export default function ScrapbookBook({
                   Thank You for Staying, Jenita...
                 </h4>
                 <p style={{ fontSize: '0.78rem', color: '#8c6571', margin: '0 0 8px 0' }}>
-                  Terima kasih sudah jadi temen main bareng & curhat selama di MTs (16 Tahun) — From Cacaa 🤍
+                  Terima kasih sudah jadi temen main bareng & curhat yang paling seru (16 Tahun) — From Cacaa 🤍
                 </p>
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', justifyContent: 'center' }}>
