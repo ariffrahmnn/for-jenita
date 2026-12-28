@@ -126,7 +126,7 @@ const rawLetterSections = [
   {
     id: 's_heart',
     type: 'signoff_heart',
-    text: "🤍",
+    text: "From Cacaa 🤍",
   },
 ];
 
@@ -864,7 +864,7 @@ export default function ScrapbookBook({
                     fontStyle: 'italic',
                   }}
                 >
-                  Masih barengan sebelum tamat sekolah MTs 🤍
+                  From Cacaa · Masih barengan sebelum tamat sekolah MTs 🤍
                 </p>
               </div>
 
@@ -2196,7 +2196,7 @@ export default function ScrapbookBook({
                   Thank You for Staying, Jenita...
                 </h4>
                 <p style={{ fontSize: '0.78rem', color: '#8c6571', margin: '0 0 8px 0' }}>
-                  Terima kasih sudah jadi temen main bareng & curhat selama di MTs (16 Tahun).
+                  Terima kasih sudah jadi temen main bareng & curhat selama di MTs (16 Tahun) — From Cacaa 🤍
                 </p>
 
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '5px', justifyContent: 'center' }}>

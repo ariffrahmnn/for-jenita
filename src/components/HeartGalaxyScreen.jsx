@@ -257,7 +257,7 @@ export default function HeartGalaxyScreen({ onContinue, onPlayMusic }) {
             textShadow: '0 0 10px rgba(255, 133, 162, 0.6)',
           }}
         >
-          16 Tahun · Kenangan MTs 🤍
+          16 Tahun · Kenangan MTs · From Cacaa 🤍
         </p>
       </div>
 

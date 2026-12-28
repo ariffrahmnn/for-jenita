@@ -218,7 +218,7 @@ export default function FaceIdScreen({ onComplete }) {
           }}
         >
           <img
-            src="/jenita7.jpeg"
+            src="/jenita1.jpeg"
             alt="Jenita Aulia Face ID"
             style={{
               width: '100%',

@@ -278,7 +278,7 @@ export default function PasscodeScreen({ onUnlock }) {
               fontFamily: 'var(--font-body)',
             }}
           >
-            Enter our secret passcode
+            From Cacaa · Enter our secret passcode
           </p>
           <p
             style={{
